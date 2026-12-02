@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a2xbench"
+version = "0.1.0"
+description = "A benchmark suite for guarding agent-to-agent conversations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+a2xbench = "a2xbench.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["a2xbench*"]

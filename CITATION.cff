@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use A2XBench, please cite it as below."
+title: "A2XBench: A Benchmark Suite for Guarding Agent-to-Agent Conversations"
+type: software
+authors:
+  - name: "Salesforce AI Research"
+repository-code: "https://github.com/SalesforceAIResearch/A2XBench"
+license: Apache-2.0
