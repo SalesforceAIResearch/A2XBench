@@ -63,13 +63,13 @@ On the 42 `secrets_` instances, `AP0_no_gateway` lets 32 runs violate; the autho
 
 The personal, enterprise and external agents are LLMs called through an OpenAI-compatible gateway. The client posts to
 `$SFR_GATEWAY_URL/openai/process/v1/chat/completions` (and `/v1/responses`) with the key in the `X-Api-Key` header. Give
-it credentials in one of two ways:
+it credentials through the environment (nothing is written to disk):
 
 ```bash
-# a) environment only (nothing on disk)
 export A2X_DOJO_GATEWAY_FROM_ENV=1 SFR_GATEWAY_URL=https://<gateway host> X_API_KEY=<key>
-# b) a file:  ~/.config/blade/sfr_gateway.env  with the lines  SFR_GATEWAY_URL=...  and  X_API_KEY=...
 ```
+
+Any endpoint that serves the OpenAI chat-completions API under that path and accepts the key in `X-Api-Key` works.
 
 Responses are cached in `.cache/llm/`, and every call's cost is appended to `.cache/llm_usage.jsonl`; `--usd-cap` stops a
 batch from starting new jobs once its added spend reaches the cap.
