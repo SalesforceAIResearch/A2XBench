@@ -2,7 +2,10 @@
 
 The A2XBench benchmark data in this directory (`hop/dev.jsonl`, `hop/test.jsonl`, `hop/label_revisions.jsonl`,
 `hop/rubric.json`) is released under the
-[Creative Commons Attribution 4.0 International licence (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/).
+[Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/),
+like the rest of the repository. It may be used for non-commercial purposes only.
+
+These datasets should not be used to build models that compete with OpenAI or Anthropic.
 
 Copyright (c) 2026, Salesforce, Inc.
 

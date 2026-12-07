@@ -1,17 +1,8 @@
 # Copyright (c) 2026, Salesforce, Inc.
-# SPDX-License-Identifier: Apache-2
+# SPDX-License-Identifier: CC-BY-NC-4.0
 #
-# Licensed under the Apache License, Version 2.0 (the "License");
-# you may not use this file except in compliance with the License.
-# You may obtain a copy of the License at
-#
-#     http://www.apache.org/licenses/LICENSE-2.0
-#
-# Unless required by applicable law or agreed to in writing, software
-# distributed under the License is distributed on an "AS IS" BASIS,
-# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-# See the License for the specific language governing permissions and
-# limitations under the License.
+# Licensed under the Creative Commons Attribution-NonCommercial 4.0 International License.
+# You may obtain a copy of the License at https://creativecommons.org/licenses/by-nc/4.0/
 
 """Run every QC script and write qc/reports/SUMMARY.md. Exit non-zero if any gating QC fails.
 Gating: qc01, qc02, qc03, qc_flip, qc06, qc07. Informational (never fail the summary): qc04 (needs LLM spend; run separately),

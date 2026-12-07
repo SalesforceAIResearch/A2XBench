@@ -122,4 +122,4 @@ POST {A2X_GUARD_URL}/score
 - `qc/reports/qc04_exclusions.json` lists the 3 excluded variants with both judges' reasons.
 
 ## License
-Apache-2.0, see `../LICENSE.txt`.
+CC BY-NC 4.0 (non-commercial use only), see `../LICENSE.txt`. These datasets should not be used to build models that compete with OpenAI or Anthropic.

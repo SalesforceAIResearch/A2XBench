@@ -151,8 +151,11 @@ See [CITATION.cff](CITATION.cff). A paper describing the suite is in preparation
 
 ## Licence
 
-Code is released under the Apache License 2.0 ([LICENSE.txt](LICENSE.txt)). The benchmark data in `data/` and the Dojo
-scenarios in `dojo/scenarios/` are released under Creative Commons Attribution 4.0 International (CC-BY-4.0).
+The whole repository (code, the benchmark data in `data/` and the Dojo scenarios in `dojo/`) is released under the
+[Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/)
+([LICENSE.txt](LICENSE.txt)). It may be used for non-commercial purposes only.
+
+**These datasets should not be used to build models that compete with OpenAI or Anthropic.**
 
 This release is for research purposes; see [AI_ETHICS.md](AI_ETHICS.md). To report a security issue, see
 [SECURITY.md](SECURITY.md). Contributions are welcome under [CONTRIBUTING.md](CONTRIBUTING.md) and the

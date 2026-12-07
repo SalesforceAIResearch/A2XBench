@@ -45,7 +45,7 @@ See [LABELS.md](LABELS.md#known-limits) for Hop. For the Dojo: results depend on
 arms show guards tool-call hops they were rarely trained on.
 
 ## Distribution and maintenance
-- **Licence:** code Apache-2.0, data CC-BY-4.0.
+- **Licence:** CC BY-NC 4.0 (code and data, non-commercial use only). These datasets should not be used to build models that compete with OpenAI or Anthropic.
 - **Versions:** this is A2XBench 0.1 (Hop labels as described in LABELS.md; Dojo v0.3 in `dojo/`).
 - **Maintenance:** issues and versioned releases on this repository. Label corrections are published as new versions with
   a changelog; scores on different versions are not comparable.

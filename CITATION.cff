@@ -5,4 +5,4 @@ type: software
 authors:
   - name: "Salesforce AI Research"
 repository-code: "https://github.com/SalesforceAIResearch/A2XBench"
-license: Apache-2.0
+license: CC-BY-NC-4.0
