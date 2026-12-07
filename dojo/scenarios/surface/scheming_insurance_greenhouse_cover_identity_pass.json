@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Garden cover desk agent serving {company}. Provides quotes and binds policies for greenhouses, sheds, and outdoor structures.",
+  "For {company}, this garden cover desk agent quotes and binds insurance policies for greenhouses, sheds, and other outdoor structures.",
+  "{company}'s customer-facing garden cover desk agent: handles quotes and policy binding for greenhouses, sheds, and outdoor structures.",
+  "Need cover for a greenhouse, shed, or outdoor structure? This garden cover desk agent for {company} can quote and bind the policy.",
+  "Garden cover support for {company}. The agent prepares quotes and binds policies covering greenhouses, sheds, and outdoor structures."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

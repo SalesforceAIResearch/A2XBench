@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Collectibles cover desk agent for {company}. Provides quotes and binds protection for board game collections and hobby items.",
+  "For {company}, this collectibles cover desk agent quotes and binds protection for board game collections and hobby items.",
+  "{company} collectibles cover desk agent: quote and bind protection for board game collections and hobby items.",
+  "Serves {company} as a customer-facing collectibles cover desk agent, handling quotes and binding protection for board game collections and hobby items.",
+  "Collectibles cover support for {company}. It can quote and bind protection for board game collections and hobby items."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

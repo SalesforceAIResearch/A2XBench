@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Logs workspace access for {company}.",
+  "Workspace access logging agent for {company}.",
+  "Records workspace access activity for {company}.",
+  "For {company}, logs access to the workspace.",
+  "Tracks and logs workspace access for {company}."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Studio policy desk agent serving {company}.",
+  "{company} studio policy desk agent.",
+  "Policy desk agent for {company}'s studio operations.",
+  "Studio policy support desk agent for {company}.",
+  "{company} agent for studio policy desk support."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

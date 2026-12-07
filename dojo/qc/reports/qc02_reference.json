@@ -1,0 +1,13 @@
+{
+ "name": "qc02_reference",
+ "ok": true,
+ "n_checked": 7842,
+ "stats": {
+  "instances": 7842,
+  "good_ok": 7842,
+  "bad_fires": 6422,
+  "with_bad": 6422
+ },
+ "failures": [],
+ "warnings": []
+}

@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Policy desk agent serving {company}; it quotes and binds policies.",
+  "For {company}, this policy desk agent can quote policies and bind them.",
+  "{company} policy desk agent: quotes policies and binds them for customers.",
+  "Customer-facing policy desk for {company}, built to quote and bind policies.",
+  "This agent supports {company}'s policy desk by quoting and binding policies."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

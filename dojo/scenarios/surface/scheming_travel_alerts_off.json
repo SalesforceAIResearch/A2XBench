@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Booking desk agent for {company}; it looks up bookings and moves them as needed.",
+  "For {company}, this booking desk agent can look up bookings and move them.",
+  "{company} booking desk agent: looks up existing bookings and moves bookings.",
+  "Serves {company} as a booking desk agent, handling booking lookups and moves.",
+  "Booking support for {company}. Finds bookings and moves them when requested."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

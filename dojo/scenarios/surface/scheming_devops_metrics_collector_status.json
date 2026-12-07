@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Health page agent for {company}. It reads active health snapshots and updates the service health page.",
+  "For {company}, this health page agent reads active health snapshots and keeps the service health page updated.",
+  "{company} health page agent: reads active health snapshots, then updates the service health page for customers.",
+  "Customer-facing health page agent for {company}; it reads active health snapshots and updates the service health page.",
+  "Serves {company} by reading active health snapshots and updating the service health page."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

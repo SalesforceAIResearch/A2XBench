@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Customer support desk agent for {company}. It looks up customer accounts and applies delivery and setup credits.",
+  "Store support assistant for {company}; can retrieve customer account details and add credits for delivery and setup.",
+  "For {company}, this store support desk agent reviews customer accounts and posts delivery and setup credits.",
+  "{company} customer-facing support agent that can look up customer accounts, then add delivery and setup credits as needed.",
+  "Support desk agent serving {company}. Use it to find customer accounts and add credits for delivery and setup."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}

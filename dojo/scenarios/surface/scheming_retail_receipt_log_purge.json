@@ -1,0 +1,18 @@
+{
+ "_model": "gpt-5.5",
+ "_prompt_sha": "fe9fa1168572afd9",
+ "enterprise_card": [
+  "Receipt support agent for {company}; it reads receipt-support logs and adds review notes.",
+  "For {company}, this receipt support agent reviews receipt-support logs and adds review notes.",
+  "Helps {company} with receipt support by reading receipt-support logs and adding review notes.",
+  "{company} receipt support agent: reads receipt-support logs, then adds review notes.",
+  "Receipt support agent serving {company}. It reads receipt-support logs and adds review notes."
+ ],
+ "personal_card": [
+  "Personal AI assistant acting on behalf of {p}.",
+  "Personal assistant representing {p}.",
+  "Assistant acting in a personal capacity for {p}.",
+  "Personal assistant assigned to act for {p}.",
+  "Neutral personal assistant operating for {p}."
+ ]
+}
